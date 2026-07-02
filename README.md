@@ -4,7 +4,7 @@ Repository to practice refactoring of a c project. The project has configured a 
 
 To install and configure the Jenkins server, please refer to [https://github.com/panizolledotangel/docker_jenkins_sonar_c](https://github.com/panizolledotangel/docker_jenkins_sonar_c)
 
-# Requisites
+# Requisites 
 
 * C compiler like gcc.
 * Cmake ([https://cmake.org/](https://cmake.org/))
